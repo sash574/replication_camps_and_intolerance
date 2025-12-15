@@ -8,4 +8,4 @@ Since the article is open access, it is included in the repository. Additionally
 
 Link to the Replication Archive: https://doi.org/10.7910/DVN/0PY9EA
 
-This replication is rather a showcase of possibilities of resampling and linear model selection possibilities than a precise paper replication. The main analysis though is an exact replica of the paper's main analysis - except for the models using the g-estimator.
+This replication is rather a showcase of possibilities of resampling and linear model selection than a precise paper replication. The main analysis though is an exact replica of the paper's main analysis - except for the models using the g-estimator.
